@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<style>
+    body {background-color: aquamarine;
+    }
+</style>
+<body>
+<h1 align="center">Student Registration Form</h1>
+<form action="#" method="post" enctype="multipart/form-data">
+    <tr>Roll Number :</tr>
+    <input type="text" name="rollno" required size="50"><br><br>
+
+    <tr>Student Name :</tr>
+    <input type="text" name="student_name" required size="50"><br><br>
+
+    <tr>Father Name :</tr>
+    <input type="text" name="father_name" required size="50"><br><br>
+
+    <tr></tr>Date of Birth :</tr>
+    <input type="date" name="dob" required size="50"><br><br>
+
+    <tr>Mobile Number :</tr>
+    <input type="tel" name="mobile_number" required size="50"><br><br>
+
+    <tr>Email Address :</tr>
+    <input type="email" name="email" required size="50"><br><br>
+
+    <tr>Password :</tr>
+    <input type="password" name="password" required size="50"><br><br>
+
+    <tr>Gender :</tr>
+    <input type="radio" name="gender" value="male" required> Male
+    <input type="radio" name="gender" value="female" required> Female
+    <input type="radio" name="gender" value="other" required> Other<br><br>
+
+    <tr>Department :</tr>
+    <select name="department" required>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="IT">IT</option>
+        <option value="Civil">Civil</option>
+        <option value="Mechanical">Mechanical</option>
+    </select>
+    <br><br>
+
+        <tr>Course:</tr>
+        <select name="course" required>
+            <option value="Phyton"></option>
+            <option value="Java"></option>
+            <option value="Web Development"></option>
+            <option value="Graphic Designing"></option>
+        </select>
+        <br><br>
+
+        <tr>Student Photo:</tr>
+        <input type="file" name="Photo" required size="50"><br><br>
+
+        <tr>City:</tr>
+        <input type="text" name="city" required size="50"><br><br>
+
+        <tr>Address:</tr>
+        <textarea name="address" rows="5" cols="30" required size="50"></textarea>
+        <br><br>
+
+        <input type="submit" value="Register">
+</form>
+</body>
+</html>
